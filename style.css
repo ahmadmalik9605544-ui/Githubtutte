@@ -1,0 +1,23 @@
+/*
+Theme Name: Malik Boys Hostel
+Theme URI: https://example.com/hostel-portal
+Author: Malik
+Author URI: https://example.com
+Description: Hostel Management System - Student & Admin portal for room bookings, courses and student management. Converted from a standalone PHP application into a WordPress theme.
+Version: 1.0.0
+Requires at least: 5.0
+Tested up to: 6.4
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+Text Domain: hostel-portal
+*/
+
+/* Front-end reset so SB Admin 2 / Bootstrap pages render predictably */
+body.hp-landing,
+body.page-template-page-student-login,
+body.page-template-page-student-registration,
+body.page-template-page-feedback,
+body.page-template-page-forgot-password {
+    background-color: #d2d6de;
+    font-family: "Source Sans Pro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
